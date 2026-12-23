@@ -95,4 +95,4 @@ Techniforge Web Development Internship — Day 15 Review & Submission
 
 ## Submission
 
-Repository: **Add your public GitHub repository URL here after publishing.**
+Repository: https://github.com/Asad-ktk/Tecniforgee-internship-day-15-mini-porject/edit/main/README.md
